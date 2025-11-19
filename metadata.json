@@ -1,0 +1,7 @@
+{
+  "name": "AirCanvas",
+  "description": "An AR-powered invisible whiteboard that lets you write in the air using your hand, powered by Gemini AI for real-time analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
